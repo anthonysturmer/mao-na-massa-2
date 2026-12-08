@@ -1,0 +1,41 @@
+body {
+  margin: 0;
+  color: #333;
+}
+
+main {
+  height: 100vh;
+  width: 100vw;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+form {
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+  width: 340px;
+  padding: 30px;
+  border: 1px solid #bdbdbd;
+}
+
+h1 {
+  font-size: 24px;
+
+}
+
+input {
+  padding: 12px;
+  border: 1px solid #bdbdbd;
+  font-size: 16px;
+  outline: none;
+}
+
+button {
+  margin-top: 10px;
+  padding: 12px;
+  border: none;
+  font-size: 15px;
+  cursor: pointer;
+}
